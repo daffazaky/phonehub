@@ -1,0 +1,180 @@
+/* ===========================
+   RESET & DASAR
+=========================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f0;
+  color: #1a1a1a;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+}
+
+nav span {
+  font-size: 20px;
+  font-weight: 700;
+  color: #01696f;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+nav ul a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+}
+
+nav ul a:hover {
+  color: #01696f;
+}
+
+/* ===========================
+   HERO
+=========================== */
+#hero {
+  text-align: center;
+  padding: 80px 40px;
+  background: linear-gradient(135deg, #f0f9f9, #e0f2f1);
+}
+
+#hero h1 {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #0f3638;
+}
+
+#hero p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 32px;
+}
+
+#hero a {
+  background-color: #01696f;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+#hero a:hover {
+  background-color: #0c4e54;
+}
+
+/* ===========================
+   PRODUK
+=========================== */
+#produk {
+  padding: 60px 40px;
+}
+
+#produk h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* KARTU PRODUK */
+.kartu {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  width: 260px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: inline-block;
+  margin: 12px;
+  vertical-align: top;
+}
+
+.kartu img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.kartu h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.kartu p {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.kartu strong {
+  display: block;
+  font-size: 16px;
+  color: #01696f;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.kartu button {
+  width: 100%;
+  padding: 10px;
+  background-color: #01696f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.kartu button:hover {
+  background-color: #0c4e54;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+  text-align: center;
+  padding: 32px;
+  background-color: white;
+  border-top: 1px solid #e0e0e0;
+  font-size: 14px;
+  color: #888;
+  margin-top: 40px;
+}
+/* KERANJANG DI NAVBAR */
+#keranjang-info {
+  background-color: #01696f;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
